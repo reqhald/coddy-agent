@@ -2,7 +2,7 @@ name: Sync with upstream
 on:
   push:
   schedule:
-    - cron: "54 */12 * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 jobs:
